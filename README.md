@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2612.20074"><strong>Paper</strong></a> &nbsp; · &nbsp;
   <a href="https://ai-nuts.github.io/self-shot/"><strong>Project page</strong></a> &nbsp; · &nbsp;
+  <a href="https://ai-nuts.github.io/self-shot/#video"><strong>Video</strong></a> &nbsp; · &nbsp;
   <a href="#quick-start"><strong>Quick start</strong></a> &nbsp; · &nbsp;
   <a href="docs/evaluation.md"><strong>Evaluation guide</strong></a> &nbsp; · &nbsp;
   <a href="#citation"><strong>Citation</strong></a>
@@ -14,11 +15,11 @@
 
 **Can a robot make its own demonstrations?** Self-Shot starts a task with no expert examples. After each attempt, the agent reviews what it saw and did, then puts selected images and action sequences into context for the next layout. The model weights stay fixed.
 
-| First layout · 8720 | Next layout · 7310 |
-|:---:|:---:|
-| ![The robot sets the final digit on its pad to complete 8720.](docs/assets/first-layout.webp) | ![The robot arranges a different set of digits into 7310.](docs/assets/next-layout.webp) |
-
-In the first layout, the robot drops the **0** short of its pad. A later grasp puts it in place. Self-Shot keeps the successful placement and reuses it when the digits change. These clips show the end of the first attempt and a sped-up view of the next one. [Inspect the original recordings](https://ai-nuts.github.io/self-shot/#idea).
+<p align="center">
+  <a href="https://ai-nuts.github.io/self-shot/#video"><img src="docs/assets/self-shot-en.webp" width="704" alt="Watch Self-Shot turn successful grasps into a demonstration for the next layout."/></a>
+  <br/>
+  <a href="https://ai-nuts.github.io/self-shot/#video"><strong>▶ Watch with sound · 0:38</strong></a>
+</p>
 
 ## How it works
 
@@ -30,6 +31,12 @@ In the first layout, the robot drops the **0** short of its pad. A later grasp p
 | **04 · Revise** | Compares the candidate with the current demonstration and retires examples that repeatedly fail to transfer. |
 
 The reviewer sees camera images, robot state, executed actions and task text. Simulator success flags and progress scores are used only for reporting.
+
+| First layout · 8720 | Next layout · 7310 |
+|:---:|:---:|
+| ![The robot sets the final digit on its pad to complete 8720.](docs/assets/first-layout.webp) | ![The robot arranges a different set of digits into 7310.](docs/assets/next-layout.webp) |
+
+In the first layout, the robot drops the **0** short of its pad. A later grasp puts it in place. Self-Shot keeps the successful placement and reuses it when the digits change. These clips show the end of the first attempt and a sped-up view of the next one. [Inspect the original recordings](https://ai-nuts.github.io/self-shot/#idea).
 
 ## RoboDojo results
 

@@ -73,8 +73,6 @@ For an independently prepared reference, pass `--reference` pointing to a direct
 
 Repeat the original command with identical settings to reuse recorded scores and completed review steps. Each output directory is locked while active. An interrupted rollout without a score, or a review whose response status is unknown, requires inspection before retrying. Use a new output directory for a fresh run. Keep recordings and model logs private. They may contain images, generated text, provider responses and local filesystem metadata.
 
-The table in the README reports the [project's recorded results](https://ai-nuts.github.io/self-shot/#results). This runner uses the pinned upstream RoboDojo scorer. The original experiments used a local scoring fix for `pour_by_language`. Record the scorer revision when comparing that task.
-
 ## Reviewing a recording
 
 The review command accepts a policy recording containing `observations.jsonl`, `decisions.jsonl` and `tool_results.jsonl`. Use the grasp-center convention, original prediction horizon, task documentation and zero-based stream order. The command may call the reviewer model when cached judgments are absent.
