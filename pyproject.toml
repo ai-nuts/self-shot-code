@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "self-shot-robot-use"
+version = "0.2.0"
+description = "Self-Shot post-episode in-context demonstration learning for robot manipulation"
+readme = "README.md"
+license-files = ["LICENSES/*.txt", "NOTICE.md"]
+requires-python = ">=3.10"
+dependencies = ["jsonschema>=4.18,<5", "numpy>=1.26,<3", "Pillow>=10,<13"]
+
+[project.scripts]
+self-shot = "selfshot.cli:main"
+self-shot-eval = "selfshot.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
