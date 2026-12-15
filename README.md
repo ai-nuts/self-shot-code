@@ -17,8 +17,6 @@
 
 <p align="center">
   <a href="https://ai-nuts.github.io/self-shot/#video"><img src="docs/assets/self-shot-en.webp" width="704" alt="Watch Self-Shot turn successful grasps into a demonstration for the next layout."/></a>
-  <br/>
-  <a href="https://ai-nuts.github.io/self-shot/#video"><strong>▶ Watch with sound · 0:38</strong></a>
 </p>
 
 ## How it works
