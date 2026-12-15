@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="38" viewBox="0 0 140 38">
+  <rect x=".5" y="2.5" width="139" height="33" rx="16.5" fill="#112640" stroke="#405875"/>
+  <g transform="translate(16 10)" fill="none" stroke="#9fd5ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9" cy="9" r="7.5"/>
+    <ellipse cx="9" cy="9" rx="3.2" ry="7.5"/>
+    <path d="M1.5 9h15"/>
+  </g>
+  <text x="82" y="24" fill="#f2f8ff" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold">Project page</text>
+</svg>

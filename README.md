@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2612.20074"><strong>Paper</strong></a> &nbsp; · &nbsp;
-  <a href="https://ai-nuts.github.io/self-shot/"><strong>Project page</strong></a> &nbsp; · &nbsp;
-  <a href="https://ai-nuts.github.io/self-shot/#video"><strong>Video</strong></a> &nbsp; · &nbsp;
-  <a href="#quick-start"><strong>Quick start</strong></a> &nbsp; · &nbsp;
-  <a href="docs/evaluation.md"><strong>Evaluation guide</strong></a> &nbsp; · &nbsp;
-  <a href="#citation"><strong>Citation</strong></a>
+  <a href="https://arxiv.org/abs/2612.20074"><img src="docs/assets/icons/paper.svg" height="38" alt="Paper"/></a>
+  <a href="https://ai-nuts.github.io/self-shot/"><img src="docs/assets/icons/project.svg" height="38" alt="Project page"/></a>
+  <a href="https://ai-nuts.github.io/self-shot/#video"><img src="docs/assets/icons/video.svg" height="38" alt="Video"/></a>
+  <a href="#quick-start"><img src="docs/assets/icons/quick-start.svg" height="38" alt="Quick start"/></a>
+  <a href="docs/evaluation.md"><img src="docs/assets/icons/evaluation.svg" height="38" alt="Evaluation guide"/></a>
+  <a href="#citation"><img src="docs/assets/icons/citation.svg" height="38" alt="Citation"/></a>
 </p>
 
 # Self-Shot In-Context Learning for Robot-Use Agents
