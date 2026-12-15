@@ -109,4 +109,8 @@ Each run writes a `summary.json` with per-layout results, success rate and mean 
 }
 ```
 
+## License
+
+The Self-Shot code is available under the [MIT License](LICENSE).
+
 Built on [RoboICL](https://github.com/Mosi-AI/RoboICL) and [RoboDojo](https://github.com/Mosi-AI/RoboDojo). See [attribution and licenses](NOTICE.md).

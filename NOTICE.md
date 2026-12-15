@@ -4,4 +4,4 @@ Self-Shot is research code for *Self-Shot In-Context Learning for Robot-Use Agen
 
 The camera composer and policy integration use [RoboICL](https://github.com/Mosi-AI/RoboICL). See the [RoboICL MIT license](LICENSES/RoboICL.txt). The optional [simulation adapter](docs/robotwin.md) follows the [RoboTwin](https://github.com/RoboTwin-Platform/RoboTwin) evaluation and control loop. Its [MIT license](LICENSES/RoboTwin.txt) is included.
 
-Simulator installations, assets and expert recordings are obtained separately and remain subject to their own licenses. These upstream notices cover their respective components. The authors have not specified a repository-wide redistribution license for Self-Shot.
+The [MIT License](LICENSE) applies to the Self-Shot code. Third-party components retain their respective copyright and license notices. Simulator installations, assets and expert recordings are obtained separately and remain subject to their own licenses.
