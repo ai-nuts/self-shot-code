@@ -15,10 +15,10 @@ VERDICTS = ("done", "not_done", "unsure")
 
 def measure(item, grip, height):
     """(median finger opening while closed after the stall, hand rise while closed) of one interaction."""
-    end = item["open"] if item["open"] is not None else len(grip[item["arm"]]) - 1
+    end = item["open"] if item["open"] is not None else len(grip[item["arm"]])
     g, z = grip[item["arm"]], height[item["arm"]]
     width = statistics.median(g[item["held"] : max(end, item["held"] + 1)])
-    return width, max(z[item["close"] : end + 1]) - z[item["close"]]
+    return width, max(z[item["close"] : end]) - z[item["close"]]
 
 
 def frames(item, total):
